@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "git-2.52.0.tar.xz",
+      "gost12": "cd0fd32304a0177effee0d40db44a560f57092f26249866a728ffd3c21f53cdf",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "git-2.52.0.tar.xz",
+      "remote_url": "https://www.kernel.org/pub/software/scm/git/git-2.52.0.tar.xz",
+      "sha256": "3cd8fee86f69a949cb610fee8cd9264e6873d07fa58411f6060b3d62729ed7c5",
+      "size": 7957064,
+      "token": "https://www.kernel.org/pub/software/scm/git/git-2.52.0.tar.xz",
+      "wanted": "git-2.52.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "git",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.52.0-1",
+    "name": "git",
+    "release": "1",
+    "version": "2.52.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "git.spec",
+    "gost12": "3b89be72fa32c9e1111258766fd77258d3f4f236fe385bda487ac696211a29dd",
+    "preprocessed_sha256": "47117a81ccb29789373dcc2d97dc6f5355fd61461b9c8576dead262fabdc14fb",
+    "sha256": "6590aa5ae3f0d5877c4a3c28c0f97c02d3435d4b9dd46d6f578efd48924c5482"
+  }
+}

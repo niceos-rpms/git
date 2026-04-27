@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://git-scm.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "git",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "git"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.52.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6590aa5ae3f0d5877c4a3c28c0f97c02d3435d4b9dd46d6f578efd48924c5482"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4e241a362918fb80415344b045d40866d1bb72a6cd3242aa4e6d478010844d46"
+        }
+      ],
+      "purl": "pkg:rpm/git@2.52.0-1",
+      "type": "library",
+      "version": "2.52.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3cd8fee86f69a949cb610fee8cd9264e6873d07fa58411f6060b3d62729ed7c5"
+        }
+      ],
+      "name": "git-2.52.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.kernel.org/pub/software/scm/git/git-2.52.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "git-2.52.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://git-scm.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "git",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "git"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.52.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6590aa5ae3f0d5877c4a3c28c0f97c02d3435d4b9dd46d6f578efd48924c5482"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4e241a362918fb80415344b045d40866d1bb72a6cd3242aa4e6d478010844d46"
+        }
+      ],
+      "purl": "pkg:rpm/git@2.52.0-1",
+      "type": "library",
+      "version": "2.52.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
